@@ -4,4 +4,4 @@ In this window you need to input your login and password to access the cloud. Bo
 
 If you are filled in wrong login and/or password, then the 'Error' must appeard.
 
-![Error auth](cloud-project/images/AuthWError.png)
+![Error auth](https://github.com/SttDmitry/cloud-project/blob/master/images/AuthWError.png)
