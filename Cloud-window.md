@@ -1,6 +1,6 @@
 This window is provides you a functionality use.
 
-![](https://disk.yandex.ru/client/disk/Cloud?idApp=client&dialog=slider&idDialog=%2Fdisk%2FCloud%2FCloudW.png)
+![](https://github.com/SttDmitry/cloud-project/blob/master/images/CloudW.png)
 
 Desc.:
 1. - field with the name of the local path of storage on your PC.
@@ -12,4 +12,6 @@ Desc.:
 
 After successfull log in this window will appear. On the start both buttons will be `locked` from usage. To unlock them you must click on file in either lists of files (local or cloud). If list is blank, then by pushing `Upload` or `Download` buttons nothing will not happen.
 
-![](https://downloader.disk.yandex.ru/preview/4ac02cb3f3624c0380d1a2bd0a336cbc1446d10f07156e3555212ca7058d77a5/609532db/cxjkw0d1dAxoU2LHzdOewXskMTMWX8rmJzrSVC44Sy93jmwUN8TmFCjj5K-ScoQ0EnA-csEc5jiMINuH0YcuLg%3D%3D?uid=0&filename=CloudW2.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&owner_uid=0&tknv=v2&size=1920x938)
+![](https://github.com/SttDmitry/cloud-project/blob/master/images/CloudW2.png)
+
+![](https://github.com/SttDmitry/cloud-project/blob/master/images/CloudW3.png)
