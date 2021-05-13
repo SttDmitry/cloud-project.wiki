@@ -1,6 +1,6 @@
 This window is provides you a functionality use.
 
-![](https://downloader.disk.yandex.ru/preview/e97bf9de6f272bcce1348f29bd47bd3365e6e306684335f28f0b805da7f1ca94/6095307d/guzKpdmFRcnW8AHiaqrFKXskMTMWX8rmJzrSVC44Sy9K72EXjK5WXsfcCFH9J9DuVA18TPZryox5q4PETBIm-g%3D%3D?uid=0&filename=CloudW.png&disposition=inline&hash=&limit=0&content_type=image%2Fpng&owner_uid=0&tknv=v2&size=2048x2048)
+![](https://disk.yandex.ru/client/disk/Cloud?idApp=client&dialog=slider&idDialog=%2Fdisk%2FCloud%2FCloudW.png)
 
 Desc.:
 1. - field with the name of the local path of storage on your PC.
